@@ -25,7 +25,7 @@ Usually, this behavior is achieved through *class inheritance*, but may be achie
         - this should return `self`
     - `fit_transform(X)`
         - this should be implemented as `return self.fit(X).labels_`
-3. Possible "new" concepts for regionalization? open for definition
+3. Possible "new" concepts for regionalization? open for definition (do not implement on classes)
     - `update(new_X)`
         - modify existing partition to accommodate new data.
         - return labels for new data
