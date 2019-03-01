@@ -26,8 +26,8 @@ Usually, this behavior is achieved through *class inheritance*, but may be achie
     - `fit_transform(X)`
         - this should be implemented as `return self.fit(X).labels_`
 3. Possible "new" concepts for regionalization? open for definition (do not implement on classes)
-    - `update(new_X)`
+    - ~~`update(new_X)`~~ not needed
         - modify existing partition to accommodate new data.
         - return labels for new data
-    - `assign(new_X)`
+    - `assign(new_X)` implement in a utility, because this does not pertain to the clustering algorithm directly. 
         - assign observations to regions using the region hull
